@@ -1,5 +1,3 @@
-# How to Debug Assignments
-
 1. Open the "developer tools" inside your browser (this tutorial is based on Chrome, but Firefox (and all oder modern browser) are virtually identical in this regard):
 
 ![chrome dev tools](http://denniskb.github.io/hy475/wiki/debug/debug1.png)
