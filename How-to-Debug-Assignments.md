@@ -6,7 +6,7 @@
 
 ![chrome dev tools](http://denniskb.github.io/hy475/wiki/debug/debug2.png)
 
-3. The console also allows you to print anything you like by inserting the `console.log()` function into your script. Among other things this is useful to see the values of variables. In the example below I wanted to to checkout the values of `this.s` and `this.v` over time. I inserted an empty `console.log()` call to force a newline and make the output more readable:
+3. The console also allows you to print anything you like by inserting the `console.log()` function into your script. Among other things this is useful to see the values of variables. In the example below I wanted to checkout the values of `this.s` and `this.v` over time. I inserted an empty `console.log('')` call to force a newline and make the output more readable:
 
 ![chrome dev tools](http://denniskb.github.io/hy475/wiki/debug/debug3.png)
 
