@@ -44,7 +44,7 @@ The "near"- and "far plane" are two arbitrarily defined distances in front of/be
 Multiple things happen in clip space, in order of importance:
 
 - Objects get *stretched* (by different amounts along different axes, depending on the aspect ratio) so they look the *same* when viewed through a camera with a FOV of 90&deg; as they did before when viewed through our original camera. (If our camera already had a FOV of 90&deg; nothing happens.)
-- The `w` component is set to `-y` (`-z` in the case of OpenGL) (described in depth in this [tutorial](http://www.songho.ca/opengl/gl_projectionmatrix.html)).<sup>1</sup>
+- The `w` component is set to `-y` (`-z` in the case of OpenGL), i.e. `[x, y, w]` in eye space becomes `[x', y', -y]` in clip space (described in depth in this [tutorial](http://www.songho.ca/opengl/gl_projectionmatrix.html)).<sup>1</sup>
 - The y-axis (z-axis in OpenGL) is flipped. We just transitioned from a right-handed to a left-handed coordinate system.
 
 Why would we want our camera to have a FOV of 90&deg; (while maintaining the appearence of our world)? Because it makes clipping trivial: **Viewed through a 90&deg;-FOV camera, a point is visible as long as it is no further from the y-axis than it is from the camera** or, formally, `-w <= x(,y,z) < w`.<sup>1</sup>
